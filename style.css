@@ -1,0 +1,19 @@
+body{
+    background:#f4f6f9;
+    font-family:Arial;
+}
+
+.container-box{
+    width:100%;
+    max-width:450px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    margin:auto;
+    margin-top:50px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+img{
+    border-radius:50%;
+}
